@@ -1,0 +1,11 @@
+- follow the zen of python (python <<< "import this")
+- do use python >=3.12
+- do use type annotations
+- do no add unnecessary dependencies
+- do test your changes with pytest
+- do check code with pylint
+- do check code with flake8
+- do check code with mypy
+- document features in README.md
+- document decisions in ARCHITECTURE.md
+- document also the options you decided to not to follow and explain why you made the decision
